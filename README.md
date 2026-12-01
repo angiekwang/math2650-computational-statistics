@@ -9,3 +9,4 @@
 - [Lab 07](Lab07_MATH2650.R): Cross-Validation: K-Fold, Leave-One-Out, and Monte Carlo.
 - [Lab 08](Lab08_MATH2650.R): Parametric and non-parametric bootstrapping for interval estimation.
 - [Lab 09](Lab09_MATH2650.R), [Lab 10](Lab10_Code_MATH2650.R): Elementary Bayesian statistics.
+- [Lab 11](Lab11_Code_MATH2650.R): Gibbs Sampling
